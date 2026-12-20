@@ -3,33 +3,33 @@
   <groupId>fun.barwa</groupId>
   <artifactId>characters-security</artifactId>
   <versioning>
-    <lastUpdated>20261220170002</lastUpdated>
+    <lastUpdated>20261220172059</lastUpdated>
     <snapshot>
-      <timestamp>20261220.170002</timestamp>
-      <buildNumber>3</buildNumber>
+      <timestamp>20261220.172059</timestamp>
+      <buildNumber>5</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <classifier>javadoc</classifier>
-        <extension>jar</extension>
-        <value>0.0.11-20261220.170002-3</value>
-        <updated>20261220170002</updated>
+        <extension>pom</extension>
+        <value>0.0.11-20261220.172059-5</value>
+        <updated>20261220172059</updated>
       </snapshotVersion>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>0.0.11-20261220.170002-3</value>
-        <updated>20261220170002</updated>
+        <classifier>javadoc</classifier>
+        <extension>jar</extension>
+        <value>0.0.11-20261220.172059-5</value>
+        <updated>20261220172059</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.11-20261220.170002-3</value>
-        <updated>20261220170002</updated>
+        <value>0.0.11-20261220.172059-5</value>
+        <updated>20261220172059</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.11-20261220.170002-3</value>
-        <updated>20261220170002</updated>
+        <value>0.0.11-20261220.172059-5</value>
+        <updated>20261220172059</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
