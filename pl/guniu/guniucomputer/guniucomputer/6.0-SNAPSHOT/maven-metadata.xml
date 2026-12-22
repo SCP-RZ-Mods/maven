@@ -3,21 +3,21 @@
   <groupId>pl.guniu.guniucomputer</groupId>
   <artifactId>guniucomputer</artifactId>
   <versioning>
-    <lastUpdated>20261222144952</lastUpdated>
+    <lastUpdated>20261222151353</lastUpdated>
     <snapshot>
-      <timestamp>20261222.144952</timestamp>
-      <buildNumber>1</buildNumber>
+      <timestamp>20261222.151353</timestamp>
+      <buildNumber>2</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>jar</extension>
-        <value>6.0-20261222.144952-1</value>
-        <updated>20261222144952</updated>
+        <extension>pom</extension>
+        <value>6.0-20261222.151353-2</value>
+        <updated>20261222151353</updated>
       </snapshotVersion>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>6.0-20261222.144952-1</value>
-        <updated>20261222144952</updated>
+        <extension>jar</extension>
+        <value>6.0-20261222.151353-2</value>
+        <updated>20261222151353</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
