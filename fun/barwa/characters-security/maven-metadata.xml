@@ -3,12 +3,13 @@
   <groupId>fun.barwa</groupId>
   <artifactId>characters-security</artifactId>
   <versioning>
-    <latest>0.0.12-SNAPSHOT</latest>
+    <latest>0.0.21-SNAPSHOT</latest>
     <versions>
       <version>0.0.10-SNAPSHOT</version>
       <version>0.0.11-SNAPSHOT</version>
       <version>0.0.12-SNAPSHOT</version>
+      <version>0.0.21-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261220172315</lastUpdated>
+    <lastUpdated>20261222145019</lastUpdated>
   </versioning>
 </metadata>
