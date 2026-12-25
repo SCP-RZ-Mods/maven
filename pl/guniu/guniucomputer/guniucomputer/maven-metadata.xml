@@ -3,10 +3,11 @@
   <groupId>pl.guniu.guniucomputer</groupId>
   <artifactId>guniucomputer</artifactId>
   <versioning>
-    <latest>6.0-SNAPSHOT</latest>
+    <latest>6.1-SNAPSHOT</latest>
     <versions>
       <version>6.0-SNAPSHOT</version>
+      <version>6.1-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261225214625</lastUpdated>
+    <lastUpdated>20261225223807</lastUpdated>
   </versioning>
 </metadata>

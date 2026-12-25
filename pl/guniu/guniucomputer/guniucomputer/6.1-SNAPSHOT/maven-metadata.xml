@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>pl.guniu.guniucomputer</groupId>
+  <artifactId>guniucomputer</artifactId>
+  <versioning>
+    <lastUpdated>20261225223756</lastUpdated>
+    <snapshot>
+      <timestamp>20261225.223756</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>6.1-20261225.223756-1</value>
+        <updated>20261225223756</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>6.1-20261225.223756-1</value>
+        <updated>20261225223756</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>6.1-SNAPSHOT</version>
+</metadata>
